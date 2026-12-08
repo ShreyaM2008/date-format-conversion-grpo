@@ -1,0 +1,25 @@
+prompt,expected_answer,category
+"Tuesday, March 3, 2026",2026-03-03,weekday prefix
+"Friday, 14 Feb 2031",2031-02-14,weekday prefix
+"March 3rd, 2026",2026-03-03,ordinal suffix
+"the 21st of June, 1984",1984-06-21,ordinal suffix
+"march 9, 1999",1999-03-09,lowercase month
+"DECEMBER 25, 2040",2040-12-25,uppercase month
+"Sept. 9, 1999",1999-09-09,unusual abbreviation
+03.04.2026,2026-03-04,dot separator
+7.4.76,1976-07-04,dot separator
+2026/03/04,2026-03-04,year-first
+2031-11-05,2031-11-05,already ISO
+"The meeting is scheduled for July 4, 2031.",2031-07-04,date inside a sentence
+Please convert: 10/12/88 (thanks!),1988-10-12,date inside a sentence
+"June 5, 1820",1820-06-05,year outside 1950-2049
+"January 1, 2101",2101-01-01,year outside 1950-2049
+1/1/00,2000-01-01,cutoff boundary
+12/31/49,2049-12-31,cutoff boundary
+1/1/50,1950-01-01,cutoff boundary
+"February 29, 2023",INVALID,invalid date
+"April 31st, 2030",INVALID,invalid date
+13/13/2013,INVALID,invalid date
+Feb 30 1990,INVALID,invalid date
+2/29/00,2000-02-29,leap-year edge
+2/29/2100,INVALID,leap-year edge

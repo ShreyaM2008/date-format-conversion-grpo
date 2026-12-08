@@ -40,3 +40,23 @@ def test_dataset():
     assert len({r['prompt'] for r in rows}) == 600
     assert all(expected_iso(r['prompt']) == r['expected_answer'] for r in rows)
     assert any(r['expected_answer'] == 'INVALID' for r in rows)
+
+
+def test_reward_cannot_be_gamed():
+    # Trailing text: ignored after the first line, but fails on the same line.
+    assert score(' 2026-03-03\nextra text', '2026-03-03') == 1
+    assert score('2026-03-03 extra text', '2026-03-03') == 0
+    # Always answering INVALID earns nothing on a valid date.
+    assert score('INVALID', '2026-03-03') == 0
+    # Wrong casing or wording of INVALID earns nothing.
+    assert score('Invalid', 'INVALID') == 0
+    assert score('invalid date', 'INVALID') == 0
+    # A real date in place of INVALID earns nothing, even partial credit.
+    assert score('2026-02-28', 'INVALID') == 0
+    # An impossible date gets no partial credit for matching parts.
+    assert score('2026-02-30', '2026-02-28') == 0
+    # Echoing the input or using another format earns nothing.
+    assert score('03/03/26', '2026-03-03') == 0
+    assert score('2026/03/03', '2026-03-03') == 0
+    # Empty output earns nothing.
+    assert score('', '2026-03-03') == 0

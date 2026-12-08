@@ -1,0 +1,128 @@
+{
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "examples": 20,
+  "average_reward": 0.0,
+  "exact_match_accuracy": 0.0,
+  "details": [
+    {
+      "prompt": "March 32, 1991",
+      "expected": "INVALID",
+      "predicted": "1991-MAR-32",
+      "reward": 0.0
+    },
+    {
+      "prompt": "11/31/00",
+      "expected": "INVALID",
+      "predicted": "2000-11-30",
+      "reward": 0.0
+    },
+    {
+      "prompt": "32 Oct 1996",
+      "expected": "INVALID",
+      "predicted": "1996-10-03",
+      "reward": 0.0
+    },
+    {
+      "prompt": "09-31-1957",
+      "expected": "INVALID",
+      "predicted": "1957-12-31",
+      "reward": 0.0
+    },
+    {
+      "prompt": "02/30/54",
+      "expected": "INVALID",
+      "predicted": "02-30-1954",
+      "reward": 0.0
+    },
+    {
+      "prompt": "February 29, 2003",
+      "expected": "INVALID",
+      "predicted": "2003-02-29",
+      "reward": 0.0
+    },
+    {
+      "prompt": "9/31/61",
+      "expected": "INVALID",
+      "predicted": "09/31/61",
+      "reward": 0.0
+    },
+    {
+      "prompt": "32 Oct 1957",
+      "expected": "INVALID",
+      "predicted": "1957-10-32",
+      "reward": 0.0
+    },
+    {
+      "prompt": "04-31-1965",
+      "expected": "INVALID",
+      "predicted": "1965-04-31",
+      "reward": 0.0
+    },
+    {
+      "prompt": "10/32/23",
+      "expected": "INVALID",
+      "predicted": "2023-10-32",
+      "reward": 0.0
+    },
+    {
+      "prompt": "January 32, 2000",
+      "expected": "INVALID",
+      "predicted": "2000-01-32",
+      "reward": 0.0
+    },
+    {
+      "prompt": "1/32/78",
+      "expected": "INVALID",
+      "predicted": "01/32/78",
+      "reward": 0.0
+    },
+    {
+      "prompt": "32 Mar 2021",
+      "expected": "INVALID",
+      "predicted": "2021-03-32",
+      "reward": 0.0
+    },
+    {
+      "prompt": "07-32-1987",
+      "expected": "INVALID",
+      "predicted": "1987-07-32",
+      "reward": 0.0
+    },
+    {
+      "prompt": "09/31/68",
+      "expected": "INVALID",
+      "predicted": "1968-09-31",
+      "reward": 0.0
+    },
+    {
+      "prompt": "May 32, 2023",
+      "expected": "INVALID",
+      "predicted": "2023-05-32",
+      "reward": 0.0
+    },
+    {
+      "prompt": "11/31/21",
+      "expected": "INVALID",
+      "predicted": "2021-11-30",
+      "reward": 0.0
+    },
+    {
+      "prompt": "32 Oct 1963",
+      "expected": "INVALID",
+      "predicted": "1963-10-32",
+      "reward": 0.0
+    },
+    {
+      "prompt": "11-31-2023",
+      "expected": "INVALID",
+      "predicted": "2023-11-30",
+      "reward": 0.0
+    },
+    {
+      "prompt": "02/31/97",
+      "expected": "INVALID",
+      "predicted": "1997-02-31",
+      "reward": 0.0
+    }
+  ]
+}

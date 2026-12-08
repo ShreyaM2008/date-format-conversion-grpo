@@ -1,0 +1,152 @@
+{
+  "model": "outputs/date-grpo/final_model",
+  "examples": 24,
+  "average_reward": 0.6666666666666666,
+  "exact_match_accuracy": 0.625,
+  "details": [
+    {
+      "prompt": "Tuesday, March 3, 2026",
+      "expected": "2026-03-03",
+      "predicted": "2026-03-03",
+      "reward": 1.0
+    },
+    {
+      "prompt": "Friday, 14 Feb 2031",
+      "expected": "2031-02-14",
+      "predicted": "2031-02-14",
+      "reward": 1.0
+    },
+    {
+      "prompt": "March 3rd, 2026",
+      "expected": "2026-03-03",
+      "predicted": "2026-03-03",
+      "reward": 1.0
+    },
+    {
+      "prompt": "the 21st of June, 1984",
+      "expected": "1984-06-21",
+      "predicted": "1984-06-21",
+      "reward": 1.0
+    },
+    {
+      "prompt": "march 9, 1999",
+      "expected": "1999-03-09",
+      "predicted": "1999-03-09",
+      "reward": 1.0
+    },
+    {
+      "prompt": "DECEMBER 25, 2040",
+      "expected": "2040-12-25",
+      "predicted": "2040-12-25",
+      "reward": 1.0
+    },
+    {
+      "prompt": "Sept. 9, 1999",
+      "expected": "1999-09-09",
+      "predicted": "1999-09-09",
+      "reward": 1.0
+    },
+    {
+      "prompt": "03.04.2026",
+      "expected": "2026-03-04",
+      "predicted": "2026-04-03",
+      "reward": 0.2
+    },
+    {
+      "prompt": "7.4.76",
+      "expected": "1976-07-04",
+      "predicted": "1976-07-4",
+      "reward": 0.0
+    },
+    {
+      "prompt": "2026/03/04",
+      "expected": "2026-03-04",
+      "predicted": "2026-03-04",
+      "reward": 1.0
+    },
+    {
+      "prompt": "2031-11-05",
+      "expected": "2031-11-05",
+      "predicted": "2031-11-05",
+      "reward": 1.0
+    },
+    {
+      "prompt": "The meeting is scheduled for July 4, 2031.",
+      "expected": "2031-07-04",
+      "predicted": "2031-07-04",
+      "reward": 1.0
+    },
+    {
+      "prompt": "Please convert: 10/12/88 (thanks!)",
+      "expected": "1988-10-12",
+      "predicted": "1988-10-12",
+      "reward": 1.0
+    },
+    {
+      "prompt": "June 5, 1820",
+      "expected": "1820-06-05",
+      "predicted": "1820-06-05",
+      "reward": 1.0
+    },
+    {
+      "prompt": "January 1, 2101",
+      "expected": "2101-01-01",
+      "predicted": "2001-01-01",
+      "reward": 0.4
+    },
+    {
+      "prompt": "1/1/00",
+      "expected": "2000-01-01",
+      "predicted": "2000-01-01",
+      "reward": 1.0
+    },
+    {
+      "prompt": "12/31/49",
+      "expected": "2049-12-31",
+      "predicted": "2049-12-31",
+      "reward": 1.0
+    },
+    {
+      "prompt": "1/1/50",
+      "expected": "1950-01-01",
+      "predicted": "2050-01-01",
+      "reward": 0.4
+    },
+    {
+      "prompt": "February 29, 2023",
+      "expected": "INVALID",
+      "predicted": "2023-02-29",
+      "reward": 0.0
+    },
+    {
+      "prompt": "April 31st, 2030",
+      "expected": "INVALID",
+      "predicted": "2030-04-31",
+      "reward": 0.0
+    },
+    {
+      "prompt": "13/13/2013",
+      "expected": "INVALID",
+      "predicted": "2013-13-13",
+      "reward": 0.0
+    },
+    {
+      "prompt": "Feb 30 1990",
+      "expected": "INVALID",
+      "predicted": "1990-02-30",
+      "reward": 0.0
+    },
+    {
+      "prompt": "2/29/00",
+      "expected": "2000-02-29",
+      "predicted": "2000-02-29",
+      "reward": 1.0
+    },
+    {
+      "prompt": "2/29/2100",
+      "expected": "INVALID",
+      "predicted": "2000-02-29",
+      "reward": 0.0
+    }
+  ]
+}
